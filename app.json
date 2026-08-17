@@ -2,10 +2,14 @@
   "expo": {
     "name": "fcalc",
     "slug": "fcalc",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "extra": {
+      "author": "sparrko",
+      "releasesUrl": "https://github.com/fcalc-app/fcalc-client/releases"
+    },
     "ios": {
       "supportsTablet": true
     },
@@ -16,7 +20,7 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "package": "com.anonymous.fcalc"
+      "package": "com.sparrko.fcalc"
     },
     "web": {
       "favicon": "./assets/favicon.png"
